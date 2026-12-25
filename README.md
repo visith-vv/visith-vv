@@ -3,7 +3,7 @@ Draft a GitHub README for my public repository named `digital-literacy-portfolio
 Required sections:
 # My Digital Literacy & AI Portfolio
 ## About me
-My name is Samon Rotanakvisith, first-year software engineering student
+My name is Samon Rotanakvisith, first-year software engineering student at CADT
 ## What I learned
 - How to verify AI output by opening primary sources instead of trusting fluent text
 - How to use Boolean operators (AND, OR, NOT) and the CRAAP test to evaluate sources
