@@ -15,6 +15,6 @@ My name is Samon Rotanakvisith, first-year software engineering student
 - NotebookLM: grounded Q&A with source quotes
 - Perplexity: web-backed search with clickable links
 - Semantic Scholar: finding peer-reviewed academic papers
-## Contact
+## Contact info
 - Professional link only: (No contact)
 
