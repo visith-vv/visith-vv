@@ -1,16 +1,20 @@
-## Hi there 👋
+Draft a GitHub README for my public repository named `digital-literacy-portfolio` following this exact structure and rules:
 
-<!--
-**visith-vv/visith-vv** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Required sections:
+# My Digital Literacy & AI Portfolio
+## About me
+My name is Samon Rotanakvisith, first-year software engineering student
+## What I learned
+- How to verify AI output by opening primary sources instead of trusting fluent text
+- How to use Boolean operators (AND, OR, NOT) and the CRAAP test to evaluate sources
+- How to avoid plagiarism and patchwriting by paraphrasing in my own words and citing properly
+- How LLMs predict next tokens and why hallucinations happen
+- How to write clearer prompts using Role, Context, Task, Format, and Constraints
+## Tools I used
+- Zotero: saved and cited sources
+- NotebookLM: grounded Q&A with source quotes
+- Perplexity: web-backed search with clickable links
+- Semantic Scholar: finding peer-reviewed academic papers
+## Contact
+- Professional link only: (No contact)
 
-Here are some ideas to get you started:
-
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
